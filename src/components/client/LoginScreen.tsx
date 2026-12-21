@@ -95,7 +95,7 @@ export function LoginScreen() {
               ref={userRef}
               id="client-user"
               className="lock-input"
-              placeholder="ghostbyte"
+              placeholder="admin"
               autoComplete="username"
               value={username}
               onChange={(e) => {

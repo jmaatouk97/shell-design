@@ -51,11 +51,11 @@ export interface ClientAccount {
 }
 
 export const DEMO_ACCOUNT: ClientAccount = {
-  username: "ghostbyte",
-  email: "ghostbyte@nexus.gg",
-  password: "nexus123",
+  username: "admin",
+  email: "admin@nexus.gg",
+  password: "admin",
   memberId: "NX-2291",
-  initials: "GB",
+  initials: "AD",
   tier: "PLUS",
   balanceUsd: 24.5,
   sessionMinutesLeft: 92,

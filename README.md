@@ -39,7 +39,7 @@ npm run preview
 `/` and `/hub` open the **member-facing kiosk** — a separate experience from the operator console. It is keyboard-first and uses its own Zustand store (`src/clientStore.ts`) and catalogue (`src/clientData.ts`, 224 titles).
 
 - **Lock screen** — full-viewport key art that slowly cross-fades behind a dark scrim, frosted sign-in card, password visibility toggle, inline validation, and a station badge (`PC-04`) with a power menu. Username auto-focus; Enter submits.
-- **Sign in with** `ghostbyte` / `nexus123` (also shown on the card).
+- **Sign in with** `admin` / `admin` (also shown on the card).
 - **Hub header** — Library / Discovery toggle, `Ctrl+K` or `/` quick search, notifications, live session timer, USD ⇄ LBP balance toggle, and a menu with Order Snacks / Top Up / Lock / Sign Out. Sign out clears filters and returns to the login screen.
 - **Library** — Continue Playing shelf plus a dense responsive grid with playtime, last played, disk size and patch status.
 - **Discovery** — 16:9 featured hero, horizontal shelves and the full catalogue with player counts and tier badges.
