@@ -37,7 +37,7 @@ import { alerts } from "../data";
 import { useThemePreset } from "../theme";
 
 const NAV = [
-  { to: "/", label: "Overview", icon: LayoutDashboard },
+  { to: "/overview", label: "Overview", icon: LayoutDashboard },
   { to: "/cafe", label: "Cafe & Floor", icon: UtensilsCrossed },
   { to: "/stock", label: "Stock", icon: Boxes },
   { to: "/finance", label: "Finance", icon: Wallet },
@@ -51,7 +51,7 @@ const NAV = [
 ];
 
 const TITLES: Record<string, string> = {
-  "/": "Overview",
+  "/overview": "Overview",
   "/cafe": "Cafe & Floor",
   "/stock": "Stock & Inventory",
   "/finance": "Finance",

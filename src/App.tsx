@@ -12,6 +12,7 @@ import Settings from "./pages/Settings";
 import Events from "./pages/Events";
 import UIShowcase from "./pages/UIShowcase";
 import Games from "./pages/Games";
+import ClientHub from "./components/client/ClientHub";
 import { useThemePreset } from "./theme";
 
 export default function App() {
@@ -22,8 +23,10 @@ export default function App() {
     <GlassSystemProvider>
       <BrowserRouter basename={import.meta.env.BASE_URL.replace(/\/$/, "")}>
         <Routes>
+          <Route index element={<ClientHub />} />
+          <Route path="hub" element={<ClientHub />} />
           <Route element={<Shell />}>
-            <Route index element={<Overview />} />
+            <Route path="overview" element={<Overview />} />
             <Route path="cafe" element={<Cafe />} />
             <Route path="stock" element={<Stock />} />
             <Route path="finance" element={<Finance />} />

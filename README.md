@@ -19,7 +19,8 @@ npm run preview
 
 | Route | Module |
 | --- | --- |
-| `/` | Overview — live KPIs, revenue chart, zone heatmap, activity and fleet alerts |
+| `/` · `/hub` | Client Hub — member login, Library & Discovery game grid (default landing) |
+| `/overview` | Overview — live KPIs, revenue chart, zone heatmap, activity and fleet alerts |
 | `/cafe` | Cafe & Floor — POS terminal plus the full floor map editor |
 | `/stock` | Stock — inventory filters, low-stock banner, restock and new-item flows |
 | `/finance` | Finance — revenue vs. cost, payment mix, shift ledger, debt settlement, Z-report |
@@ -30,6 +31,20 @@ npm run preview
 | `/reports` | Shift Reports — guided close, variance reconciliation, Z-report, handover |
 | `/ui-showcase` | UI Showcase — interactive component laboratory for every primitive in the system |
 | `/settings` | Settings — theme presets, density, motion and operational preferences |
+
+## Client Hub (demo landing)
+
+`/` and `/hub` open the **member-facing kiosk** — a separate experience from the operator console. It is keyboard-first and uses its own Zustand store (`src/clientStore.ts`) and catalogue (`src/clientData.ts`, 224 titles).
+
+- **Lock screen** — full-viewport key art that slowly cross-fades behind a dark scrim, frosted sign-in card, password visibility toggle, inline validation, and a station badge (`PC-04`) with a power menu. Username auto-focus; Enter submits.
+- **Sign in with** `ghostbyte` / `nexus123` (also shown on the card).
+- **Hub header** — Library / Discovery toggle, `Ctrl+K` or `/` quick search, notifications, live session timer, USD ⇄ LBP balance toggle, and a menu with Order Snacks / Top Up / Lock / Sign Out. Sign out clears filters and returns to the login screen.
+- **Library** — Continue Playing shelf plus a dense responsive grid with playtime, last played, disk size and patch status.
+- **Discovery** — 16:9 featured hero, horizontal shelves and the full catalogue with player counts and tier badges.
+- **Controls** — live search (title / acronym / publisher), quick chips, a collapsible filter drawer, three density modes, aspect-matched skeletons, a virtualized grid (only visible rows are mounted), and an empty state with four trending games.
+- **Cards** — hover/focus scales to 1.04 with a frosted action drawer; image-free CSS key art keeps the demo self-contained on GitHub Pages.
+
+The operator console remains available at `/overview`, `/cafe`, `/stock`, `/finance`, `/members`, `/monitoring`, `/games`, `/events`, `/reports`, `/settings` and `/ui-showcase`.
 
 ## HeroUI everywhere
 
